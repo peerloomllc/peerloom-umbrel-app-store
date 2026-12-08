@@ -4,7 +4,7 @@ name: PeerLoom Seeder
 icon: https://peerloomllc.com/assets/icon-peerloom-seeder.svg
 tagline: Keeps your PeerLoom apps in sync while your phones sleep
 category: networking
-version: "1.0.0"
+version: "1.0.2"
 port: 8761
 description: >-
   Your PeerLoom apps sync phone to phone. When everyone's phones are asleep or
@@ -35,7 +35,7 @@ repo: https://github.com/peerloomllc/peerloom-seeder
 support: https://github.com/peerloomllc/peerloom-seeder/issues
 gallery: []
 releaseNotes: >-
-  Updated PeerLoom Seeder to 1.0.0. Release notes: https://github.com/peerloomllc/peerloom-seeder/releases/tag/v1.0.0
+  Updated PeerLoom Seeder to 1.0.2. Release notes: https://github.com/peerloomllc/peerloom-seeder/releases/tag/v1.0.2
 path: ""
 defaultUsername: ""
 # umbrelOS shows the derived app password next to the app when this is set.
