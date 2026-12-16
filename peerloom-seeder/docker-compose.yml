@@ -8,7 +8,7 @@ services:
   # host-networked service, so the dashboard has its own login
   # (SEEDER_PASSWORD, the app password umbrelOS shows next to the app).
   app:
-    image: ghcr.io/peerloomllc/peerloom-seeder:1.0.0@sha256:e568957363b0e3ba57935093276c5d734ca3c288738a0dd736ec0081d635f4e1
+    image: ghcr.io/peerloomllc/peerloom-seeder:1.0.1@sha256:b5cf5d178fb0e13fc048ff110b411bd969a231ae3ac6d63419e43832120b59cc
     restart: on-failure
     stop_grace_period: 1m
     network_mode: host
