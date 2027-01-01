@@ -16,7 +16,7 @@ services:
   # umbrelOS fills with the app password shown next to PearTune in the app list.
   # The host refuses to start on a non-loopback bind without it.
   app:
-    image: ghcr.io/peerloomllc/peartune-host:0.2.62@sha256:6692d567d61ea8f9a8d806f35324f9a1e221902dd49bd40a33a39efcff83d711
+    image: ghcr.io/peerloomllc/peartune-host:0.2.63@sha256:db2bcf1be5b0148b63b0809b7612eb231bee7e40c397e51d5cb066cb8c4a855c
     restart: on-failure
     stop_grace_period: 1m
     network_mode: host
@@ -28,6 +28,9 @@ services:
       PEARTUNE_PASSWORD: ${APP_PASSWORD}
       PEARTUNE_NAME: My Library
       PEARTUNE_DATA: /data
+      # Run as umbrelOS's own user instead of root. It owns the app data, the Downloads
+      # folder and the attached drives (host/docker-start.sh).
+      PEARTUNE_RUN_AS: "1000:1000"
       # Point PearTune at the Navidrome you already run on this box. Leave the URL
       # empty to serve a plain folder instead (mounted at /music below).
       PEARTUNE_NAVIDROME_URL: ${APP_PEARTUNE_NAVIDROME_URL:-}
